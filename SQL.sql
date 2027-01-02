@@ -944,8 +944,16 @@ use ilsdb
 
 use ilsdb
 
-create table prisoners
-values(towheed
+
+
+
+
+use ilsdb
+
+exec sp_tables @table_owner = 'dbo'
+
+
+select * from empolye
 
 
 
